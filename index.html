@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Picklr Fort Collins Flipbook</title>
+    <!-- StPageFlip core styles -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/src/Style/stPageFlip.min.css"
+    />
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="flipbook-container">
+      <!-- Navigation buttons -->
+      <button id="prevBtn" class="nav-btn" title="Previous Page">&#10094;</button>
+      <div id="book" class="page-book"></div>
+      <button id="nextBtn" class="nav-btn" title="Next Page">&#10095;</button>
+    </div>
+    <!-- PageFlip library -->
+    <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.min.js"></script>
+    <!-- Data for each page -->
+    <script src="bookData.js"></script>
+    <!-- Behaviour script -->
+    <script src="script.js"></script>
+  </body>
+</html>
